@@ -1,3 +1,5 @@
+> **Moved:** this project now lives in [agent-guard](https://github.com/yksanjo/agent-guard) as [`agent_guard.loop_watch`](https://github.com/yksanjo/agent-guard/blob/main/docs/loop_watch.md), with its full history. This repo is archived.
+
 # agent-loop-watch
 
 Spot repeated tool-call/result cycles at the end of an agent trace, without running the agent.
